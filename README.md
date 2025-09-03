@@ -245,9 +245,26 @@ Se CONSERVARÁN estos archivos:
 - **Solo quiero borrar deployments**
   - Ajusta `KEEP_*` hasta que la vista previa muestre **solo deployments** como eliminables (ver 5.1).
 
+
 ---
 
-## 9) Notas
+## 9) Ejemplos
+**Eliminación Simulada**
+
+/images/EjemploSimuladoEliminacionDatosParte1.png
+
+
+/images/EjemploSimuladoEliminacionDatosParte2.png
+
+
+**Eliminación Real**
+
+/images/EjemploRealEliminacionDatos.png
+
+
+---
+
+## 10) Notas
 
 - Borrar **conversaciones** elimina **mensajes** asociados.  
 - El **Files API** es independiente: si no activas `PURGE_FILES` o proteges con `KEEP_*`, tus archivos/imagenes **no se tocan**.  
@@ -255,7 +272,7 @@ Se CONSERVARÁN estos archivos:
 
 ---
 
-## 10) Comando final recomendado
+## 11) Comando final recomendado
 
 Cuando la vista previa coincida con lo que quieres borrar:
 
@@ -265,4 +282,6 @@ node ./purge-all.js --yes
 
 ¡Listo! 💥
 
-# Desarrollado por: Isaac Quinapallo
+# Desarrollado por: 
+**Isaac Quinapallo - Area de Inovación y Desarrollo IT**
+**Derechos Reservados para VIDANOVA**
