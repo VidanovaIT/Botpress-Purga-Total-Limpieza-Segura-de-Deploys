@@ -249,17 +249,19 @@ Se CONSERVARÁN estos archivos:
 ---
 
 ## 9) Ejemplos
-**Eliminación Simulada**
-
-/images/EjemploSimuladoEliminacionDatosParte1.png
 
 
-/images/EjemploSimuladoEliminacionDatosParte2.png
+### Eliminación Simulada
+
+![Eliminación simulada — Parte 1](images/EjemploSimuladoEliminacionDatosParte1.png)
+
+![Eliminación simulada — Parte 2](images/EjemploSimuladoEliminacionDatosParte2.png)
 
 
-**Eliminación Real**
+### Eliminación Real
 
-/images/EjemploRealEliminacionDatos.png
+![Eliminación real](images/EjemploRealEliminacionDatos.png)
+
 
 
 ---
